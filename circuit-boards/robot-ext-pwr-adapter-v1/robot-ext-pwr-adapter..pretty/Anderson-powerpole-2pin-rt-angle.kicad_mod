@@ -1,0 +1,178 @@
+(footprint "Anderson-powerpole-2pin-rt-angle"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "37c3988c-dd9c-4b93-bfd9-f34e30c5a480")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Untitled"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b67cb7b6-f2f4-4a2f-b7b6-e7b9896e5723")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "54c4c6b9-488c-42b9-a6a0-07d3eecb0206")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "712c2e46-70ea-4d84-8de5-ec43e3a04f88")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.493 30.48)
+		(end -7.493 11.43)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "34676f0e-4676-4c50-9d7e-f92f596a4f9c")
+	)
+	(fp_line
+		(start -7.493 30.48)
+		(end 7.493 30.48)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6844ea6a-6607-44e2-bc01-d1e9b6b2b88d")
+	)
+	(fp_line
+		(start 7.493 30.48)
+		(end 7.493 11.43)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "166e2d40-1deb-4616-807f-70ee5f365601")
+	)
+	(fp_poly
+		(pts
+			(xy -3.81 30.988) (xy -4.826 32.004) (xy -2.794 32.004)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "8e5d5da6-7f6b-4d8c-a6d5-c759e904afdd")
+	)
+	(fp_rect
+		(start -7.62 0)
+		(end 7.62 30.48)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "bdbf0005-32ab-46cb-95e8-adfed6ca402c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "9ecbf924-7fa9-47b8-8bc0-de5e38c7a85c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" thru_hole circle
+		(at -7.3914 9.906)
+		(size 2.159 2.159)
+		(drill 1.1938)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e2f16c91-90e1-46be-baf6-494378418958")
+	)
+	(pad "" thru_hole circle
+		(at 7.3914 9.906)
+		(size 2.159 2.159)
+		(drill 1.1938)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5ccd9061-53bb-4931-901d-9aa9fe8bab0b")
+	)
+	(pad "1" thru_hole oval
+		(at -3.937 28.1432)
+		(size 6.5024 3.81)
+		(drill oval 5.2324 1.27)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3b1239fa-ba23-4cb9-a878-58c5ec5b9e19")
+	)
+	(pad "2" thru_hole oval
+		(at 3.937 28.1432)
+		(size 6.5024 3.81)
+		(drill oval 5.2324 1.27)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5adc14c6-3930-4b9f-b649-b869b4e6834a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D-Models/Anderson-1336G1 IN HSG.STEP"
+		(offset
+			(xyz 5.842 -29.845 4.445)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 -0 90)
+		)
+	)
+	(model "${KIPRJMOD}/3D-Models/Anderson-1336G1 IN HSG.STEP"
+		(offset
+			(xyz -1.905 -29.845 4.445)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 -0 90)
+		)
+	)
+)

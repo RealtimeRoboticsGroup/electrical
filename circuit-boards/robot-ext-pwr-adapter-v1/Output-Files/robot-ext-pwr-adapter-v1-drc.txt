@@ -1,0 +1,33 @@
+** Drc report for robot-ext-pwr-adapter-v1.kicad_pcb **
+** Created on 2026-11-28T20:26:49 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 5 Footprint errors **
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(6965.00 mils, 4688.00 mils): Footprint J1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(6165.00 mils, 4688.00 mils): Footprint J2
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(5365.00 mils, 4688.00 mils): Footprint J3
+[footprint_symbol_field_mismatch]: Missing symbol field 'MFG' in footprint
+    Local override; warning
+    @(7485.00 mils, 3620.00 mils): Footprint R1
+[footprint_symbol_field_mismatch]: Missing symbol field 'MFG' in footprint
+    Local override; warning
+    @(7385.00 mils, 3620.00 mils): Footprint R2
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
