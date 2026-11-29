@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "robot-ext-pwr-adapter.") (type "KiCad") (uri "${KIPRJMOD}/robot-ext-pwr-adapter..pretty") (options "") (descr ""))
+)

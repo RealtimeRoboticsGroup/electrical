@@ -1,0 +1,26 @@
+### Footprint positions - created on 2026-11-28T20:27:21 ###
+### Printed by KiCad version 10.0.8-10.0.8~ubuntu24.04.1
+## Unit = inches, Angle = deg.
+## Side : top
+# Ref     Val                 Package                                           PosX       PosY       Rot  Side
+D1        GBU5010-BP          Diode_Bridge_Vishay_GBU                         7.1200    -3.0100  180.0000  top
+D2        GBU5010-BP          Diode_Bridge_Vishay_GBU                         5.8200    -3.0100  180.0000  top
+D3        WP7113ID            LED_D3.0mm                                      7.7400    -3.8900  180.0000  top
+D4        WP7113GD            LED_D3.0mm                                      7.7400    -3.5800  180.0000  top
+D5        S1A-13-F            D_SMA                                           7.5250    -4.0850    0.0000  top
+H1        10-32_MountingHole  MountingHole_5.3mm_M5                           4.6400    -2.2400    0.0000  top
+H2        10-32_MountingHole  MountingHole_5.3mm_M5                           7.6800    -2.2400    0.0000  top
+H3        10-32_MountingHole  MountingHole_5.3mm_M5                           4.6400    -4.4500    0.0000  top
+H4        10-32_MountingHole  MountingHole_5.3mm_M5                           7.6800    -4.4500    0.0000  top
+H5        6-32_MountingHole   MountingHole_4mm                                5.5200    -2.4470    0.0000  top
+H6        6-32_MountingHole   MountingHole_4mm                                6.8200    -2.4470    0.0000  top
+J1        Anderson            Anderson-powerpole-2pin-rt-angle                6.9650    -4.6880  180.0000  top
+J2        Anderson            Anderson-powerpole-2pin-rt-angle                6.1650    -4.6880  180.0000  top
+J3        Anderson            Anderson-powerpole-2pin-rt-angle                5.3650    -4.6880  180.0000  top
+Q1        MMBT3906LT1G        SOT-23                                          7.4400    -3.8500   90.0000  top
+R1        100R-1%-1206        R_1206_3216Metric_Pad1.30x1.75mm_HandSolder     7.4850    -3.6200  -90.0000  top
+R2        1.5k-1%-1206        R_1206_3216Metric_Pad1.30x1.75mm_HandSolder     7.3850    -3.6200  -90.0000  top
+TP1       POS                 TestPoint_THTPad_D2.0mm_Drill1.0mm              4.8350    -3.2150    0.0000  top
+TP2       NEG                 TestPoint_THTPad_D2.0mm_Drill1.0mm              4.8350    -3.9300    0.0000  top
+TP3       BAT                 TestPoint_THTPad_D2.0mm_Drill1.0mm              7.2900    -3.1700    0.0000  top
+## End
