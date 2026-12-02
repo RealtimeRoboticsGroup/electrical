@@ -97,7 +97,7 @@
 				)
 				(fill
 					(type color)
-					(color 0 0 0 1)
+					(color 194 0 0 1)
 				)
 			)
 			(rectangle
@@ -120,7 +120,7 @@
 				)
 				(fill
 					(type color)
-					(color 194 0 0 1)
+					(color 0 0 0 1)
 				)
 			)
 			(rectangle

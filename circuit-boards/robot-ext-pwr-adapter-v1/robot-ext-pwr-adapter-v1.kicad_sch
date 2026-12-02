@@ -1836,7 +1836,7 @@
 					)
 					(fill
 						(type color)
-						(color 0 0 0 1)
+						(color 194 0 0 1)
 					)
 				)
 				(rectangle
@@ -1859,7 +1859,7 @@
 					)
 					(fill
 						(type color)
-						(color 194 0 0 1)
+						(color 0 0 0 1)
 					)
 				)
 				(rectangle
@@ -1964,22 +1964,10 @@
 		(uuid "df3794db-caea-4577-b9a0-f30bf78c752e")
 	)
 	(junction
-		(at 176.53 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0c8fc8fc-f56a-4201-b6ba-fa90eccc7463")
-	)
-	(junction
 		(at 168.91 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "46d019b6-c909-488b-90ea-01f61872f0a0")
-	)
-	(junction
-		(at 176.53 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "47d38cee-62a1-470a-bb62-1127bfbb69f0")
 	)
 	(junction
 		(at 237.49 114.3)
@@ -1988,16 +1976,40 @@
 		(uuid "47e9807d-23df-4fec-bff9-6da96a9a3d07")
 	)
 	(junction
+		(at 153.67 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "683224e1-cc5f-44a1-9d0b-ae238871794f")
+	)
+	(junction
 		(at 168.91 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5948caa4-3029-4aaa-8afc-b042f383f3ba")
+		(uuid "753598f3-30e9-4177-96e5-ab90d1ea5720")
+	)
+	(junction
+		(at 252.73 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "78b0f68f-ba9c-4a7f-a2c4-41101e7cdddb")
+	)
+	(junction
+		(at 176.53 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97bdf709-3f16-4977-ae18-16cf0c8c0b61")
 	)
 	(junction
 		(at 201.93 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e0b5f78-c464-4301-b8d7-8fdecd518e77")
+	)
+	(junction
+		(at 176.53 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a368eda6-c77e-4091-b50a-9622037e67a0")
 	)
 	(junction
 		(at 199.39 114.3)
@@ -2018,22 +2030,10 @@
 		(uuid "ba1196c4-cb4a-49bb-831e-37a41f9222e7")
 	)
 	(junction
-		(at 153.67 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c080e97e-3ee3-4033-8e1f-0333863c1dd1")
-	)
-	(junction
 		(at 193.04 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d021cb30-5621-45ed-86a8-aceec1219484")
-	)
-	(junction
-		(at 252.73 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e78caa9c-5a8a-464b-8238-b89b293b1aef")
 	)
 	(no_connect
 		(at 227.33 106.68)
@@ -2062,6 +2062,16 @@
 			(type default)
 		)
 		(uuid "0b137451-1f9c-4439-83a8-489e637865d4")
+	)
+	(wire
+		(pts
+			(xy 139.7 80.01) (xy 168.91 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e5661d6-c179-4443-893e-30ad11203eb7")
 	)
 	(wire
 		(pts
@@ -2095,16 +2105,6 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 114.3) (xy 274.32 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b273c91-147c-4e9f-a632-22c2adfe7726")
-	)
-	(wire
-		(pts
 			(xy 191.77 114.3) (xy 199.39 114.3)
 		)
 		(stroke
@@ -2112,16 +2112,6 @@
 			(type default)
 		)
 		(uuid "2e109fa4-c5c8-4770-b00d-e17f0da78ea1")
-	)
-	(wire
-		(pts
-			(xy 176.53 83.82) (xy 274.32 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f75858d-83cb-4001-b47d-8881889c0166")
 	)
 	(wire
 		(pts
@@ -2155,13 +2145,43 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 118.11) (xy 274.32 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "474f096c-a19d-46ee-ab01-57b0c120a403")
+	)
+	(wire
+		(pts
+			(xy 176.53 83.82) (xy 274.32 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e403fa0-c833-4909-af4f-860698a0702c")
+	)
+	(wire
+		(pts
+			(xy 252.73 114.3) (xy 274.32 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78b69928-7e3a-4a96-ae0d-19ce2ba95dd3")
+	)
+	(wire
+		(pts
 			(xy 176.53 80.01) (xy 274.32 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7b993ebc-7beb-4b01-b9ef-340e0a425439")
+		(uuid "8000ab53-ae65-4b07-8182-1f4921ee01e7")
 	)
 	(wire
 		(pts
@@ -2172,16 +2192,6 @@
 			(type default)
 		)
 		(uuid "8a3ee7c0-9b25-4019-b86e-ae26b6ffe4e4")
-	)
-	(wire
-		(pts
-			(xy 274.32 118.11) (xy 248.92 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b22eab8-87a8-455d-9939-5946ce55659c")
 	)
 	(wire
 		(pts
@@ -2235,16 +2245,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 83.82) (xy 153.67 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad4548bb-4992-4dc7-b79c-6ef70e93e51c")
-	)
-	(wire
-		(pts
 			(xy 248.92 182.88) (xy 193.04 182.88)
 		)
 		(stroke
@@ -2252,6 +2252,16 @@
 			(type default)
 		)
 		(uuid "b3525b41-de6a-4058-ae1f-3c55b98c4183")
+	)
+	(wire
+		(pts
+			(xy 139.7 83.82) (xy 153.67 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b65b2a68-4b71-413b-851f-8b5fb1080e3c")
 	)
 	(wire
 		(pts
@@ -2302,16 +2312,6 @@
 			(type default)
 		)
 		(uuid "c20df55b-10de-413f-ad20-087a52869b67")
-	)
-	(wire
-		(pts
-			(xy 139.7 80.01) (xy 168.91 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d54229bd-7b2c-4b71-af8c-b2657cb872e6")
 	)
 	(wire
 		(pts
@@ -2466,8 +2466,7 @@
 	)
 	(symbol
 		(lib_id "robot-ext-pwr-adapter:Anderson_powerpole__2pin_rt_angle")
-		(at 279.4 83.82 0)
-		(mirror x)
+		(at 279.4 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2477,7 +2476,7 @@
 		(dnp no)
 		(uuid "0457119d-565c-4fe4-bd5a-46c460d1663e")
 		(property "Reference" "J3"
-			(at 279.4 73.66 0)
+			(at 279.4 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2487,7 +2486,7 @@
 			)
 		)
 		(property "Value" "Anderson"
-			(at 279.4 76.2 0)
+			(at 279.4 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2497,7 +2496,7 @@
 			)
 		)
 		(property "Footprint" "robot-ext-pwr-adapter.:Anderson-powerpole-2pin-rt-angle"
-			(at 279.4 83.82 0)
+			(at 279.4 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2508,7 +2507,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 279.4 83.82 0)
+			(at 279.4 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2519,7 +2518,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 279.4 83.82 0)
+			(at 279.4 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2739,6 +2738,124 @@
 			(project "robot-ext-pwr-adapter-v1"
 				(path "/3556d838-03c4-47b1-a96e-deb20338bd38"
 					(reference "G1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Graphic:SYM_Arrow_XLarge")
+		(at 34.29 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "07ee048f-31cf-4e57-98c1-36d163d47ef1")
+		(property "Reference" "G17"
+			(at 34.29 213.614 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Power Pole Staple"
+			(at 40.132 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.29 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Filled arrow, 400mil"
+			(at 34.29 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Anderson Power Products, Inc."
+			(at 34.29 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG P/N" "114555P2"
+			(at 48.768 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIST" "Digikey"
+			(at 34.29 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIST P/N" "2243-114555P2-ND"
+			(at 34.29 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "robot-ext-pwr-adapter-v1"
+				(path "/3556d838-03c4-47b1-a96e-deb20338bd38"
+					(reference "G17")
 					(unit 1)
 				)
 			)
@@ -3204,6 +3321,124 @@
 			(project "robot-ext-pwr-adapter-v1"
 				(path "/3556d838-03c4-47b1-a96e-deb20338bd38"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Graphic:SYM_Arrow_XLarge")
+		(at 34.29 222.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "406c6061-4572-4a79-b5d0-bbd051c846e7")
+		(property "Reference" "G18"
+			(at 34.29 219.964 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Power Pole Staple"
+			(at 40.132 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.29 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Filled arrow, 400mil"
+			(at 34.29 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Anderson Power Products, Inc."
+			(at 34.29 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG P/N" "114555P2"
+			(at 48.768 224.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIST" "Digikey"
+			(at 34.29 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIST P/N" "2243-114555P2-ND"
+			(at 34.29 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "robot-ext-pwr-adapter-v1"
+				(path "/3556d838-03c4-47b1-a96e-deb20338bd38"
+					(reference "G18")
 					(unit 1)
 				)
 			)
@@ -4469,8 +4704,7 @@
 	)
 	(symbol
 		(lib_id "robot-ext-pwr-adapter:Anderson_powerpole__2pin_rt_angle")
-		(at 279.4 118.11 0)
-		(mirror x)
+		(at 279.4 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4480,7 +4714,7 @@
 		(dnp no)
 		(uuid "89eb4638-33c3-4d26-95dd-301331f61a60")
 		(property "Reference" "J1"
-			(at 279.4 107.95 0)
+			(at 279.4 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4490,7 +4724,7 @@
 			)
 		)
 		(property "Value" "Anderson"
-			(at 279.4 110.49 0)
+			(at 279.4 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4500,7 +4734,7 @@
 			)
 		)
 		(property "Footprint" "robot-ext-pwr-adapter.:Anderson-powerpole-2pin-rt-angle"
-			(at 279.4 118.11 0)
+			(at 279.4 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4511,7 +4745,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 279.4 118.11 0)
+			(at 279.4 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4522,7 +4756,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 279.4 118.11 0)
+			(at 279.4 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4971,6 +5205,124 @@
 			(project "robot-ext-pwr-adapter-v1"
 				(path "/3556d838-03c4-47b1-a96e-deb20338bd38"
 					(reference "G9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Graphic:SYM_Arrow_XLarge")
+		(at 34.29 208.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "b4a854bd-b47c-439e-9500-b2cfbc945bb9")
+		(property "Reference" "G16"
+			(at 34.29 205.994 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Power Pole Staple"
+			(at 40.132 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.29 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Filled arrow, 400mil"
+			(at 34.29 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Anderson Power Products, Inc."
+			(at 34.29 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG P/N" "114555P2"
+			(at 48.768 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIST" "Digikey"
+			(at 34.29 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIST P/N" "2243-114555P2-ND"
+			(at 34.29 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "robot-ext-pwr-adapter-v1"
+				(path "/3556d838-03c4-47b1-a96e-deb20338bd38"
+					(reference "G16")
 					(unit 1)
 				)
 			)
@@ -5823,7 +6175,8 @@
 	)
 	(symbol
 		(lib_id "robot-ext-pwr-adapter:Anderson_powerpole__2pin_rt_angle")
-		(at 134.62 83.82 180)
+		(at 134.62 80.01 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5831,30 +6184,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fa9f01c1-ad76-4930-9f48-f2ca11a54c55")
 		(property "Reference" "J2"
-			(at 134.62 73.66 0)
+			(at 132.08 80.6449 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "Anderson"
-			(at 134.62 76.2 0)
+			(at 132.08 83.1849 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "robot-ext-pwr-adapter.:Anderson-powerpole-2pin-rt-angle"
-			(at 134.62 83.82 0)
+			(at 134.62 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5865,7 +6219,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 83.82 0)
+			(at 134.62 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5876,7 +6230,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 134.62 83.82 0)
+			(at 134.62 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
