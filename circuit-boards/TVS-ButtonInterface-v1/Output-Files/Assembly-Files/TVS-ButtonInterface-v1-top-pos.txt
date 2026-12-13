@@ -1,0 +1,10 @@
+### Footprint positions - created on 2026-12-13T15:46:54 ###
+### Printed by KiCad version 10.0.9-10.0.9~ubuntu26.04.1
+## Unit = inches, Angle = deg.
+## Side : top
+# Ref     Val                Package                               PosX       PosY       Rot  Side
+H1        M3.7_MountingHole  MountingHole_3.7mm                  7.9100    -3.9400    0.0000  top
+H2        M3.7_MountingHole  MountingHole_3.7mm                  7.9100    -5.9040    0.0000  top
+J1        NX_CONTROL_&_UART  PinSocket_1x15_P2.54mm_Vertical     7.8687    -4.2220    0.0000  top
+J2        NX_CONTROL_&_UART  PinSocket_1x15_P2.54mm_Vertical     8.4041    -3.9220    0.0000  top
+## End

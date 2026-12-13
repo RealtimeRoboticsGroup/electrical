@@ -1,0 +1,7 @@
+### Footprint positions - created on 2026-12-13T15:46:54 ###
+### Printed by KiCad version 10.0.9-10.0.9~ubuntu26.04.1
+## Unit = inches, Angle = deg.
+## Side : bottom
+# Ref     Val                 Package                      PosX       PosY       Rot  Side
+LOGO1     SPACE_COOKIES_LOGO  SPACE_COOKIES_LOGO_7mm     8.1400    -5.5800   90.0000  bottom
+## End
