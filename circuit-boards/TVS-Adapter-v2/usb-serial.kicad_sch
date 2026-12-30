@@ -5477,7 +5477,7 @@
 			(uuid "4c6562ce-6801-4e2c-af15-493c4468dace")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "C30")
 					(unit 1)
@@ -5495,7 +5495,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "0aadd617-ecd0-4589-972e-78b41cecc345")
 		(property "Reference" "R1"
 			(at 378.46 121.92 90)
@@ -5624,7 +5624,7 @@
 			(uuid "9aab0ba2-e9a8-4bfc-98dc-ddfcc22c5bf7")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "R1")
 					(unit 1)
@@ -5767,7 +5767,7 @@
 			(uuid "5da015b0-7fff-40b0-87db-5c6b59a4a2a8")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "Q5")
 					(unit 1)
@@ -5914,7 +5914,7 @@
 			(uuid "d9b15cc5-96a2-46ac-9015-fc8db0741c66")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "R37")
 					(unit 1)
@@ -6061,7 +6061,7 @@
 			(uuid "72b0b7b8-ae19-4af1-8f9c-368a16782a3b")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "C52")
 					(unit 1)
@@ -6139,7 +6139,7 @@
 			(uuid "0c604281-5ded-4383-8e10-01a5dfff72fe")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR042")
 					(unit 1)
@@ -6328,7 +6328,7 @@
 			(uuid "e07ac1b6-7f75-45e8-b0c2-8ae238854592")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "J11")
 					(unit 1)
@@ -6405,7 +6405,7 @@
 			(uuid "16f25aa5-0f7e-4a07-8451-c874bcaa2c11")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR025")
 					(unit 1)
@@ -6559,7 +6559,7 @@
 			(uuid "72737ac9-f5b6-4a22-aba8-be2a7f3af838")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "R14")
 					(unit 1)
@@ -6750,7 +6750,7 @@
 			(uuid "b1094e4b-95f4-4ee5-bb8c-f6dd75a59093")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "U8")
 					(unit 1)
@@ -6892,7 +6892,7 @@
 			(uuid "d610efe6-1d58-43eb-b1f3-407f0161caa7")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "Q3")
 					(unit 1)
@@ -6969,7 +6969,7 @@
 			(uuid "442c564d-4320-4f0b-8954-f22740a14a19")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR060")
 					(unit 1)
@@ -7116,7 +7116,7 @@
 			(uuid "178a663c-997d-4994-a433-b3258619958f")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "C50")
 					(unit 1)
@@ -7193,7 +7193,7 @@
 			(uuid "f3dc3882-c77f-47c4-bd0d-81d3f0b3649d")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR047")
 					(unit 1)
@@ -7270,7 +7270,7 @@
 			(uuid "c72a6798-63ec-4685-9a2c-71f2aa16b89e")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR053")
 					(unit 1)
@@ -7347,7 +7347,7 @@
 			(uuid "5ce1c345-683d-4b20-bfe8-082890a534d0")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR019")
 					(unit 1)
@@ -7430,7 +7430,7 @@
 			(uuid "ac6238d0-3681-4b18-ab0b-1536adc18df6")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR023")
 					(unit 1)
@@ -7577,7 +7577,7 @@
 			(uuid "70c71dad-7d36-42fe-9b00-bd944e7046b6")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "C21")
 					(unit 1)
@@ -7725,7 +7725,7 @@
 			(uuid "66062593-0232-43f9-bd81-f40c0d4ffd94")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "R4")
 					(unit 1)
@@ -7802,7 +7802,7 @@
 			(uuid "63fec67f-a634-473b-b08b-6f0a92c37fe7")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR052")
 					(unit 1)
@@ -7879,7 +7879,7 @@
 			(uuid "52af2d9a-6b29-43f7-9ad9-427a161165db")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR035")
 					(unit 1)
@@ -8021,7 +8021,7 @@
 			(uuid "69caabb1-4dff-4eac-9986-dcdb88a9b20e")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "Q6")
 					(unit 1)
@@ -8163,7 +8163,7 @@
 			(uuid "42c037ff-5051-4344-a1a8-81fbce4d3433")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "Q8")
 					(unit 1)
@@ -8181,7 +8181,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "5f97b603-eace-43af-a71b-e3c385100f65")
 		(property "Reference" "R2"
 			(at 380.746 80.772 90)
@@ -8310,7 +8310,7 @@
 			(uuid "40849c78-4eda-4dbe-b458-53e1a4b82889")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "R2")
 					(unit 1)
@@ -8457,7 +8457,7 @@
 			(uuid "60b9f8d3-ca84-4da9-a07d-c97efe0a0982")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "C66")
 					(unit 1)
@@ -8605,7 +8605,7 @@
 			(uuid "18bbb6d2-3567-451c-aef1-a64cb4cced9a")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "C49")
 					(unit 1)
@@ -8753,7 +8753,7 @@
 			(uuid "5f652a1e-da58-4099-871c-1090390f8eba")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "C14")
 					(unit 1)
@@ -8831,7 +8831,7 @@
 			(uuid "26d125e8-c7bb-48a4-99f2-2860fa05cb29")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR037")
 					(unit 1)
@@ -8973,7 +8973,7 @@
 			(uuid "27153d88-4619-4360-81a8-382912c3791d")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "Q4")
 					(unit 1)
@@ -9121,7 +9121,7 @@
 			(uuid "50f49378-04ac-4419-a771-2bb8dd2b6f36")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "R13")
 					(unit 1)
@@ -9198,7 +9198,7 @@
 			(uuid "11191dcc-343c-4883-9266-f28c965d8ae9")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR038")
 					(unit 1)
@@ -9344,7 +9344,7 @@
 			(uuid "86b605d8-7a27-44f7-86ea-6d4ad35e03bf")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "C56")
 					(unit 1)
@@ -9492,7 +9492,7 @@
 			(uuid "48de306e-7bdd-417a-909c-e80f27151e62")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "C61")
 					(unit 1)
@@ -9639,7 +9639,7 @@
 			(uuid "5b86b0be-035f-43d4-9bd4-ceb0ba87de4e")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "C65")
 					(unit 1)
@@ -9786,7 +9786,7 @@
 			(uuid "246b5854-859b-4ea7-ad41-3fd1edd4272d")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "R36")
 					(unit 1)
@@ -9934,7 +9934,7 @@
 			(uuid "b4976e5a-8e24-4c1d-aeda-c941673bd4b0")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "C58")
 					(unit 1)
@@ -10011,7 +10011,7 @@
 			(uuid "f5bd01f3-ed52-4279-b81a-60345e81d378")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR018")
 					(unit 1)
@@ -10094,7 +10094,7 @@
 			(uuid "b4b7706f-149b-42f4-8bd5-60f0fc0674b1")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR058")
 					(unit 1)
@@ -10339,7 +10339,7 @@
 			(uuid "faa50deb-c98f-4b21-8c5c-775a98b0ed7e")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "U10")
 					(unit 1)
@@ -10416,7 +10416,7 @@
 			(uuid "6ac1eb74-8a0d-4e95-8c68-93f15e8330ed")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR024")
 					(unit 1)
@@ -10567,7 +10567,7 @@
 			(uuid "bab0ae97-55bd-4666-b142-0a9c6a011b5a")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "U1")
 					(unit 1)
@@ -10715,7 +10715,7 @@
 			(uuid "3fee7ca4-f755-40fb-a41f-1f90c7b9a42f")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "R35")
 					(unit 1)
@@ -10792,7 +10792,7 @@
 			(uuid "0910268c-fa5e-40aa-bd41-78e10fcb324a")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR055")
 					(unit 1)
@@ -10870,7 +10870,7 @@
 			(uuid "02ea0d2f-8ba6-42ed-8f73-c5bcc74134d7")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR039")
 					(unit 1)
@@ -11018,7 +11018,7 @@
 			(uuid "12d8f5b6-bd17-47bf-8a1e-b372ceedfc33")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "C13")
 					(unit 1)
@@ -11095,7 +11095,7 @@
 			(uuid "d926d8b4-367a-433a-9496-98b90d84f0c9")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR057")
 					(unit 1)
@@ -11173,7 +11173,7 @@
 			(uuid "f6a2dfda-116b-4e8f-9c33-99cc567181c1")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR041")
 					(unit 1)
@@ -11251,7 +11251,7 @@
 			(uuid "a71433aa-3faf-4969-86b3-5f6f7839b64f")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR040")
 					(unit 1)
@@ -11328,7 +11328,7 @@
 			(uuid "89dcd74e-6848-44c9-8b34-b16021df0ca7")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR054")
 					(unit 1)
@@ -11406,7 +11406,7 @@
 			(uuid "2ff3bbc1-4d85-4a8b-875a-7e028f554ddb")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR048")
 					(unit 1)
@@ -11573,7 +11573,7 @@
 			(uuid "869eee78-a052-4423-aceb-ccf9624bd5ae")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "L3")
 					(unit 1)
@@ -11656,7 +11656,7 @@
 			(uuid "44dd2db5-0c86-4d5d-81ab-365cc05c0225")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR056")
 					(unit 1)
@@ -11733,7 +11733,7 @@
 			(uuid "95e74dcf-6369-473d-bb53-a41623d3fab9")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR036")
 					(unit 1)
@@ -11810,7 +11810,7 @@
 			(uuid "535d3b4e-3c08-4b6c-a700-156b8e604a79")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR021")
 					(unit 1)
@@ -11893,7 +11893,7 @@
 			(uuid "1132f090-e51e-4ceb-be45-2b89e6f8ce13")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR033")
 					(unit 1)
@@ -12036,7 +12036,7 @@
 			(uuid "27d209d7-56aa-453d-8acc-38010092f2a5")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "U4")
 					(unit 1)
@@ -12113,7 +12113,7 @@
 			(uuid "903c938f-4566-48ab-8e4c-feb3a73c1c20")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR059")
 					(unit 1)
@@ -12261,7 +12261,7 @@
 			(uuid "d9d4116e-a94a-44c2-aedf-aa94de730a2c")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "R3")
 					(unit 1)
@@ -12408,7 +12408,7 @@
 			(uuid "1448783a-6e9d-408b-a08f-5cec93f00c13")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "C43")
 					(unit 1)
@@ -12485,7 +12485,7 @@
 			(uuid "43b36c2c-f7ec-4227-9ed0-86ff331f6a50")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR017")
 					(unit 1)
@@ -12568,7 +12568,7 @@
 			(uuid "f5dc3430-d2f3-4da5-b441-cd1c3ab39a72")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR022")
 					(unit 1)
@@ -12651,7 +12651,7 @@
 			(uuid "d04b0820-7354-4202-b1f4-fc2586cd953f")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR020")
 					(unit 1)
@@ -12734,7 +12734,7 @@
 			(uuid "3698385e-3eac-4f84-ad27-662ba0863db4")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "#PWR016")
 					(unit 1)
@@ -12888,7 +12888,7 @@
 			(uuid "0690d307-4c36-4b19-b7f7-aebf119057be")
 		)
 		(instances
-			(project "TVS-Adapter-v1"
+			(project "TVS-Adapter-v2"
 				(path "/3c9fa76f-2b37-4666-8575-58caa65def04/7f338915-7b6e-40c1-9733-742b14680646"
 					(reference "R34")
 					(unit 1)
