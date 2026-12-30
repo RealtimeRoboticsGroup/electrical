@@ -1,0 +1,4 @@
+(version 1)
+(rule "Board 10mil hole clearance except J11"
+  (constraint hole_clearance (min 10mil))
+  (condition "!(A.memberOfFootprint('J11') || B.memberOfFootprint('J11'))"))
