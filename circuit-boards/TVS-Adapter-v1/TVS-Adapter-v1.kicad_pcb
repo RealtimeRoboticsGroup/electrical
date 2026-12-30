@@ -1342,12 +1342,6 @@
 		(path "/a6db84a3-ba35-451a-8bf9-96827daead3a")
 		(sheetname "/")
 		(sheetfile "TVS-Adapter-v1.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1756,13 +1750,13 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3dModels/TL1105VFxxxx.stp"
 			(offset
-				(xyz 2.159 0.889 4.064)
+				(xyz 2.2606 0.8382 4.064)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 90 -90)
+				(xyz -0 90 -90)
 			)
 		)
 	)
@@ -8269,12 +8263,6 @@
 		(path "/f1aabdd0-ce7d-4c20-b541-925d62b7c0ae")
 		(sheetname "/")
 		(sheetfile "TVS-Adapter-v1.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8683,13 +8671,13 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3dModels/TL1105VFxxxx.stp"
 			(offset
-				(xyz 2.159 0.889 4.064)
+				(xyz 2.2606 0.8382 4.064)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 90 -90)
+				(xyz -0 90 -90)
 			)
 		)
 	)
