@@ -1,1 +1,0 @@
-../scripts/view-output.sh

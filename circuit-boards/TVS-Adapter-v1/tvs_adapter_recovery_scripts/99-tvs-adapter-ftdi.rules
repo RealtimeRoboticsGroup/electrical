@@ -1,0 +1,2 @@
+# TVS-Adapter-v1 on-board FT232RNL: allow pyftdi (libusb) access without root
+SUBSYSTEM=="usb", ATTR{idVendor}=="0403", ATTR{idProduct}=="6001", MODE="0666"
