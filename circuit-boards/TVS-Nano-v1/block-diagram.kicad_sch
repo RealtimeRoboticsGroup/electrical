@@ -6,7 +6,7 @@
 	(paper "B")
 	(title_block
 		(title "TVS Nano")
-		(date "2026-12-31")
+		(date "2027-01-01")
 		(rev "1")
 	)
 	(lib_symbols
@@ -201,8 +201,8 @@
 		)
 	)
 	(rectangle
-		(start 278.13 161.29)
-		(end 381 179.07)
+		(start 274.32 149.86)
+		(end 377.19 187.96)
 		(stroke
 			(width 0)
 			(type dash)
@@ -213,8 +213,8 @@
 		(uuid "c3085b81-f7ad-4f12-96f7-be5128c98792")
 	)
 	(rectangle
-		(start 391.16 41.91)
-		(end 410.21 77.47)
+		(start 387.35 29.21)
+		(end 406.4 64.77)
 		(stroke
 			(width 0)
 			(type default)
@@ -226,7 +226,7 @@
 	)
 	(text "Gbe"
 		(exclude_from_sim no)
-		(at 271.78 184.15 0)
+		(at 267.97 195.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -238,7 +238,7 @@
 	)
 	(text "USBSS0"
 		(exclude_from_sim no)
-		(at 271.78 69.85 0)
+		(at 267.97 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -250,7 +250,7 @@
 	)
 	(text "~{SHUTDOWN_REQ}"
 		(exclude_from_sim no)
-		(at 121.92 162.56 0)
+		(at 118.11 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -262,7 +262,7 @@
 	)
 	(text "SPI1"
 		(exclude_from_sim no)
-		(at 271.78 151.13 0)
+		(at 267.97 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -274,7 +274,7 @@
 	)
 	(text "3V3_AO"
 		(exclude_from_sim no)
-		(at 179.07 95.25 0)
+		(at 175.26 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -286,7 +286,7 @@
 	)
 	(text "(USBSS)B"
 		(exclude_from_sim no)
-		(at 323.85 76.2 0)
+		(at 320.04 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -298,7 +298,7 @@
 	)
 	(text "USB2"
 		(exclude_from_sim no)
-		(at 271.78 104.14 0)
+		(at 267.97 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -310,7 +310,7 @@
 	)
 	(text "(USB2)C"
 		(exclude_from_sim no)
-		(at 323.85 116.84 0)
+		(at 320.04 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -322,19 +322,19 @@
 	)
 	(text "VDD"
 		(exclude_from_sim no)
-		(at 93.98 129.54 0)
+		(at 104.14 100.33 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(thickness 0.1588)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "1a700106-4285-4201-b581-cefa26b017fd")
 	)
 	(text "PCIE0_0"
 		(exclude_from_sim no)
-		(at 271.78 194.31 0)
+		(at 267.97 205.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -346,7 +346,7 @@
 	)
 	(text "PCIE0_2"
 		(exclude_from_sim no)
-		(at 271.78 199.39 0)
+		(at 267.97 210.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -358,19 +358,18 @@
 	)
 	(text "3V3_AO"
 		(exclude_from_sim no)
-		(at 82.55 129.54 0)
+		(at 104.14 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(thickness 0.1588)
 			)
-			(justify right)
 		)
 		(uuid "1cf47c42-07e6-4d56-ad39-b1c9aa4b65de")
 	)
 	(text "GPIOx"
 		(exclude_from_sim no)
-		(at 271.78 137.16 0)
+		(at 267.97 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -382,7 +381,7 @@
 	)
 	(text "VDD_3V3_SYS"
 		(exclude_from_sim no)
-		(at 179.07 127 0)
+		(at 175.26 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -393,7 +392,7 @@
 	)
 	(text "GPIOx"
 		(exclude_from_sim no)
-		(at 271.78 158.75 0)
+		(at 267.97 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -405,7 +404,7 @@
 	)
 	(text "SPI0"
 		(exclude_from_sim no)
-		(at 271.78 134.62 0)
+		(at 267.97 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -417,7 +416,7 @@
 	)
 	(text "(USBSS)B"
 		(exclude_from_sim no)
-		(at 323.85 107.95 0)
+		(at 320.04 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -429,7 +428,7 @@
 	)
 	(text "VDD_5V_SYS"
 		(exclude_from_sim no)
-		(at 179.07 83.82 0)
+		(at 175.26 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -441,7 +440,7 @@
 	)
 	(text "(USB2)D"
 		(exclude_from_sim no)
-		(at 323.85 123.19 0)
+		(at 320.04 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -453,7 +452,7 @@
 	)
 	(text "3V3_PG"
 		(exclude_from_sim no)
-		(at 121.92 132.08 0)
+		(at 118.11 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -465,7 +464,7 @@
 	)
 	(text "GPIO(FAN_PWM)"
 		(exclude_from_sim no)
-		(at 214.63 210.82 0)
+		(at 210.82 198.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -475,9 +474,9 @@
 		)
 		(uuid "2f9f0d0b-7d43-407d-9a6f-6a7f18e9cfae")
 	)
-	(text "A(USB HS)"
+	(text "A(USB2)"
 		(exclude_from_sim no)
-		(at 303.53 167.64 0)
+		(at 299.72 158.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -489,7 +488,7 @@
 	)
 	(text "5V_PG"
 		(exclude_from_sim no)
-		(at 121.92 119.38 0)
+		(at 118.11 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -501,7 +500,7 @@
 	)
 	(text "IRQ"
 		(exclude_from_sim no)
-		(at 279.4 153.67 0)
+		(at 275.59 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -513,7 +512,7 @@
 	)
 	(text "(USBSS)D"
 		(exclude_from_sim no)
-		(at 323.85 120.65 0)
+		(at 320.04 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -525,7 +524,7 @@
 	)
 	(text "I2C2"
 		(exclude_from_sim no)
-		(at 271.78 204.47 0)
+		(at 267.97 215.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -537,7 +536,7 @@
 	)
 	(text "SWD"
 		(exclude_from_sim no)
-		(at 93.98 138.43 0)
+		(at 90.17 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -549,7 +548,7 @@
 	)
 	(text "(USBSS)C"
 		(exclude_from_sim no)
-		(at 323.85 114.3 0)
+		(at 320.04 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -561,7 +560,7 @@
 	)
 	(text "EN"
 		(exclude_from_sim no)
-		(at 149.86 118.11 0)
+		(at 146.05 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -573,7 +572,7 @@
 	)
 	(text "UART2"
 		(exclude_from_sim no)
-		(at 271.78 171.45 0)
+		(at 267.97 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -585,7 +584,7 @@
 	)
 	(text "PG"
 		(exclude_from_sim no)
-		(at 149.86 104.14 0)
+		(at 146.05 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -597,7 +596,7 @@
 	)
 	(text "(USB2)B"
 		(exclude_from_sim no)
-		(at 323.85 78.74 0)
+		(at 320.04 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -607,9 +606,9 @@
 		)
 		(uuid "4d71f456-a2bb-4d4b-af98-8245919e7c7d")
 	)
-	(text "B(USB HS)"
+	(text "B(USB2)"
 		(exclude_from_sim no)
-		(at 303.53 173.99 0)
+		(at 299.72 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -621,7 +620,7 @@
 	)
 	(text "PG"
 		(exclude_from_sim no)
-		(at 149.86 120.65 0)
+		(at 146.05 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -633,7 +632,7 @@
 	)
 	(text "PCIE0_3"
 		(exclude_from_sim no)
-		(at 271.78 201.93 0)
+		(at 267.97 213.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -643,9 +642,21 @@
 		)
 		(uuid "51bfa1c4-698c-403b-b8ba-f9f28bd3e120")
 	)
+	(text "to PMIC MCU"
+		(exclude_from_sim no)
+		(at 290.83 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify right)
+		)
+		(uuid "58326ebb-8ffc-490f-8b9a-8af030061942")
+	)
 	(text "GPIOx"
 		(exclude_from_sim no)
-		(at 271.78 139.7 0)
+		(at 267.97 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -657,7 +668,7 @@
 	)
 	(text "~{FORCE_RECOVERY}"
 		(exclude_from_sim no)
-		(at 271.78 173.99 0)
+		(at 267.97 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -669,19 +680,30 @@
 	)
 	(text "MAP LEGEND"
 		(exclude_from_sim no)
-		(at 400.05 44.45 0)
+		(at 396.24 31.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 		)
 		(uuid "5f4f9301-029b-48a0-bd96-c84ebf8041ce")
 	)
+	(text "USB"
+		(exclude_from_sim no)
+		(at 90.17 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "6238d986-21bf-4220-a34f-11cb570cbfa1")
+	)
 	(text "PG"
 		(exclude_from_sim no)
-		(at 149.86 153.67 0)
+		(at 146.05 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -693,7 +715,7 @@
 	)
 	(text "V_ADC"
 		(exclude_from_sim no)
-		(at 93.98 116.84 0)
+		(at 90.17 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -705,7 +727,7 @@
 	)
 	(text "3V3_AO_PG"
 		(exclude_from_sim no)
-		(at 121.92 121.92 0)
+		(at 118.11 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -717,7 +739,7 @@
 	)
 	(text "1V1_PG"
 		(exclude_from_sim no)
-		(at 121.92 137.16 0)
+		(at 118.11 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -729,7 +751,7 @@
 	)
 	(text "3V3_EN"
 		(exclude_from_sim no)
-		(at 121.92 129.54 0)
+		(at 118.11 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -741,7 +763,7 @@
 	)
 	(text "(USB2)B"
 		(exclude_from_sim no)
-		(at 323.85 110.49 0)
+		(at 320.04 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -753,7 +775,7 @@
 	)
 	(text "EN"
 		(exclude_from_sim no)
-		(at 149.86 151.13 0)
+		(at 146.05 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -765,7 +787,7 @@
 	)
 	(text "(USBSS)A"
 		(exclude_from_sim no)
-		(at 323.85 101.6 0)
+		(at 320.04 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -777,7 +799,7 @@
 	)
 	(text "IRQ"
 		(exclude_from_sim no)
-		(at 279.4 137.16 0)
+		(at 275.59 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -789,7 +811,7 @@
 	)
 	(text "I2C1"
 		(exclude_from_sim no)
-		(at 214.63 170.18 0)
+		(at 210.82 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -801,7 +823,7 @@
 	)
 	(text "(USB2)"
 		(exclude_from_sim no)
-		(at 290.83 72.39 0)
+		(at 287.02 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -811,9 +833,21 @@
 		)
 		(uuid "72a90ca3-8dd0-49cd-bbe4-f3792db882a7")
 	)
+	(text "~{RESET}"
+		(exclude_from_sim no)
+		(at 90.17 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "758d3e27-6c4d-4dcb-a1fe-5079cee9717c")
+	)
 	(text "~{SYS_RESET}"
 		(exclude_from_sim no)
-		(at 214.63 166.37 0)
+		(at 210.82 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -825,7 +859,7 @@
 	)
 	(text "TX_IRQ"
 		(exclude_from_sim no)
-		(at 279.4 156.21 0)
+		(at 275.59 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -837,7 +871,7 @@
 	)
 	(text "TX_IRQ"
 		(exclude_from_sim no)
-		(at 279.4 139.7 0)
+		(at 275.59 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -849,7 +883,7 @@
 	)
 	(text "I2C"
 		(exclude_from_sim no)
-		(at 121.92 170.18 0)
+		(at 118.11 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -861,7 +895,7 @@
 	)
 	(text "I_ADC"
 		(exclude_from_sim no)
-		(at 93.98 119.38 0)
+		(at 90.17 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -873,7 +907,7 @@
 	)
 	(text "1V8_LDO_EN"
 		(exclude_from_sim no)
-		(at 121.92 124.46 0)
+		(at 118.11 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -885,7 +919,7 @@
 	)
 	(text "(USBSS)"
 		(exclude_from_sim no)
-		(at 290.83 69.85 0)
+		(at 287.02 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -897,7 +931,7 @@
 	)
 	(text "VDD_1V8"
 		(exclude_from_sim no)
-		(at 179.07 111.76 0)
+		(at 175.26 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -908,7 +942,7 @@
 	)
 	(text "VDD_IN"
 		(exclude_from_sim no)
-		(at 214.63 66.04 0)
+		(at 210.82 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -918,9 +952,21 @@
 		)
 		(uuid "8d6e3e62-8b80-47bd-be11-4ce818589a4b")
 	)
+	(text "C(USB2)"
+		(exclude_from_sim no)
+		(at 299.72 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "8fef60d3-77bc-439e-b5d9-696fac45507e")
+	)
 	(text "(USBSS)C"
 		(exclude_from_sim no)
-		(at 323.85 82.55 0)
+		(at 320.04 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -932,7 +978,7 @@
 	)
 	(text "RX_IRQ"
 		(exclude_from_sim no)
-		(at 279.4 142.24 0)
+		(at 275.59 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -944,7 +990,7 @@
 	)
 	(text "I2C"
 		(exclude_from_sim no)
-		(at 290.83 120.65 0)
+		(at 287.02 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -956,7 +1002,7 @@
 	)
 	(text "RX_IRQ"
 		(exclude_from_sim no)
-		(at 279.4 158.75 0)
+		(at 275.59 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -968,7 +1014,7 @@
 	)
 	(text "GPIOx"
 		(exclude_from_sim no)
-		(at 271.78 153.67 0)
+		(at 267.97 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -980,7 +1026,7 @@
 	)
 	(text "USB1"
 		(exclude_from_sim no)
-		(at 271.78 72.39 0)
+		(at 267.97 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -992,7 +1038,7 @@
 	)
 	(text "(USB2)D"
 		(exclude_from_sim no)
-		(at 323.85 91.44 0)
+		(at 320.04 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1004,7 +1050,7 @@
 	)
 	(text "PG"
 		(exclude_from_sim no)
-		(at 119.38 93.98 0)
+		(at 115.57 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1016,7 +1062,7 @@
 	)
 	(text "EN"
 		(exclude_from_sim no)
-		(at 119.38 91.44 0)
+		(at 115.57 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1028,7 +1074,7 @@
 	)
 	(text "PG"
 		(exclude_from_sim no)
-		(at 149.86 137.16 0)
+		(at 146.05 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1040,7 +1086,7 @@
 	)
 	(text "(USBSS)D"
 		(exclude_from_sim no)
-		(at 323.85 88.9 0)
+		(at 320.04 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1052,7 +1098,7 @@
 	)
 	(text "UART"
 		(exclude_from_sim no)
-		(at 93.98 148.59 0)
+		(at 90.17 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1064,7 +1110,7 @@
 	)
 	(text "1V8_LDO_PG"
 		(exclude_from_sim no)
-		(at 121.92 127 0)
+		(at 118.11 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1076,7 +1122,7 @@
 	)
 	(text "PG"
 		(exclude_from_sim no)
-		(at 119.38 73.66 0)
+		(at 115.57 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1088,7 +1134,7 @@
 	)
 	(text "PCIE0_1"
 		(exclude_from_sim no)
-		(at 271.78 196.85 0)
+		(at 267.97 208.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1100,7 +1146,7 @@
 	)
 	(text "~{SYS_RESET}"
 		(exclude_from_sim no)
-		(at 121.92 166.37 0)
+		(at 118.11 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1112,7 +1158,7 @@
 	)
 	(text "~{SYS_RESET}"
 		(exclude_from_sim no)
-		(at 271.78 176.53 0)
+		(at 267.97 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1124,7 +1170,7 @@
 	)
 	(text "(USB2)"
 		(exclude_from_sim no)
-		(at 290.83 104.14 0)
+		(at 287.02 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1136,7 +1182,7 @@
 	)
 	(text "USB0"
 		(exclude_from_sim no)
-		(at 271.78 167.64 0)
+		(at 267.97 158.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1148,7 +1194,7 @@
 	)
 	(text "CAMI2C"
 		(exclude_from_sim no)
-		(at 271.78 88.9 0)
+		(at 267.97 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1160,7 +1206,7 @@
 	)
 	(text "(USB2)A"
 		(exclude_from_sim no)
-		(at 323.85 72.39 0)
+		(at 320.04 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1170,9 +1216,21 @@
 		)
 		(uuid "c81e7c03-c81b-4e39-a9ee-b7ef9ab7e63f")
 	)
+	(text "to USB Debug Hub"
+		(exclude_from_sim no)
+		(at 52.07 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify right)
+		)
+		(uuid "caea544d-0341-4260-9c67-ba82aa56b4c0")
+	)
 	(text "EN"
 		(exclude_from_sim no)
-		(at 149.86 134.62 0)
+		(at 146.05 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1184,7 +1242,7 @@
 	)
 	(text "GPIO(FAN_TACH)"
 		(exclude_from_sim no)
-		(at 214.63 213.36 0)
+		(at 210.82 200.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1196,7 +1254,7 @@
 	)
 	(text "I2C"
 		(exclude_from_sim no)
-		(at 290.83 88.9 0)
+		(at 287.02 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1208,7 +1266,7 @@
 	)
 	(text "POWER_EN"
 		(exclude_from_sim no)
-		(at 121.92 158.75 0)
+		(at 118.11 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1220,7 +1278,7 @@
 	)
 	(text "VDD_CVM"
 		(exclude_from_sim no)
-		(at 137.16 66.04 0)
+		(at 134.62 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1232,7 +1290,7 @@
 	)
 	(text "USBSS2"
 		(exclude_from_sim no)
-		(at 271.78 101.6 0)
+		(at 267.97 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1244,7 +1302,7 @@
 	)
 	(text "MODULE_ID"
 		(exclude_from_sim no)
-		(at 214.63 72.39 0)
+		(at 210.82 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1256,7 +1314,7 @@
 	)
 	(text "GPIOx"
 		(exclude_from_sim no)
-		(at 271.78 156.21 0)
+		(at 267.97 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1268,7 +1326,7 @@
 	)
 	(text "(USB2)A"
 		(exclude_from_sim no)
-		(at 323.85 104.14 0)
+		(at 320.04 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1280,7 +1338,7 @@
 	)
 	(text "(USBSS)"
 		(exclude_from_sim no)
-		(at 290.83 101.6 0)
+		(at 287.02 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1292,7 +1350,7 @@
 	)
 	(text "(GPIO00) USB_VBUS_EN0"
 		(exclude_from_sim no)
-		(at 271.78 162.56 0)
+		(at 267.97 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1302,9 +1360,21 @@
 		)
 		(uuid "e5c5be1f-ea7c-496f-9bac-b958ff7e5da6")
 	)
+	(text "~{QSPI_SS}"
+		(exclude_from_sim no)
+		(at 90.17 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "eb5b4345-bb1b-40ff-b2b1-103835b426f6")
+	)
 	(text "VDD_1V1_HUB"
 		(exclude_from_sim no)
-		(at 179.07 143.51 0)
+		(at 175.26 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1315,7 +1385,7 @@
 	)
 	(text "POWER_EN"
 		(exclude_from_sim no)
-		(at 214.63 158.75 0)
+		(at 210.82 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1327,7 +1397,7 @@
 	)
 	(text "~{SHUTDOWN_REQ}"
 		(exclude_from_sim no)
-		(at 214.63 162.56 0)
+		(at 210.82 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1339,7 +1409,7 @@
 	)
 	(text "GPIOx"
 		(exclude_from_sim no)
-		(at 271.78 142.24 0)
+		(at 267.97 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1351,7 +1421,7 @@
 	)
 	(text "(USB2)C"
 		(exclude_from_sim no)
-		(at 323.85 85.09 0)
+		(at 320.04 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1363,7 +1433,7 @@
 	)
 	(text "1V1_EN"
 		(exclude_from_sim no)
-		(at 121.92 134.62 0)
+		(at 118.11 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1375,7 +1445,7 @@
 	)
 	(text "SPI"
 		(exclude_from_sim no)
-		(at 279.4 134.62 0)
+		(at 275.59 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1387,7 +1457,7 @@
 	)
 	(text "EN"
 		(exclude_from_sim no)
-		(at 149.86 101.6 0)
+		(at 146.05 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1399,7 +1469,7 @@
 	)
 	(text "SPI"
 		(exclude_from_sim no)
-		(at 279.4 151.13 0)
+		(at 275.59 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1411,7 +1481,7 @@
 	)
 	(text "(USBSS)A"
 		(exclude_from_sim no)
-		(at 323.85 69.85 0)
+		(at 320.04 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1423,7 +1493,7 @@
 	)
 	(text_box "CAN0\nMolex SL"
 		(exclude_from_sim no)
-		(at 354.33 134.62 0)
+		(at 350.52 119.38 0)
 		(size 16.51 7.6199)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1443,7 +1513,7 @@
 	)
 	(text_box "3V3 DCDC"
 		(exclude_from_sim no)
-		(at 149.86 124.46 0)
+		(at 146.05 111.76 0)
 		(size 16.51 13.97)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1463,7 +1533,7 @@
 	)
 	(text_box "Gbe\nRJ45"
 		(exclude_from_sim no)
-		(at 354.33 180.3401 0)
+		(at 350.52 191.7701 0)
 		(size 16.51 7.6199)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1481,9 +1551,9 @@
 		)
 		(uuid "0c306c75-61cc-4eab-894a-b909b1797de1")
 	)
-	(text_box "USB3.0\nHUB1\n(TUSB8041)"
+	(text_box "USB3.2\nHUB1\n(USB7206C)"
 		(exclude_from_sim no)
-		(at 290.83 97.79 0)
+		(at 287.02 85.09 0)
 		(size 33.02 29.2099)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1503,7 +1573,7 @@
 	)
 	(text_box "PMIC\nMCU\nRP2354A"
 		(exclude_from_sim no)
-		(at 93.98 113.0299 0)
+		(at 90.17 100.3299 0)
 		(size 27.94 60.9601)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1521,9 +1591,9 @@
 		)
 		(uuid "1e20cce4-af76-4024-b5c0-b6ee29ada229")
 	)
-	(text_box "USB3.0\nHUB0\n(TUSB8041)"
+	(text_box "USB3.2\nHUB0\n(USB7206C)"
 		(exclude_from_sim no)
-		(at 290.83 66.04 0)
+		(at 287.02 53.34 0)
 		(size 33.02 29.2099)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1543,7 +1613,7 @@
 	)
 	(text_box "POWER"
 		(exclude_from_sim no)
-		(at 392.43 62.23 0)
+		(at 388.62 49.53 0)
 		(size 16.51 6.35)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1563,7 +1633,7 @@
 	)
 	(text_box "BASEBOARD I/O CONN"
 		(exclude_from_sim no)
-		(at 392.43 46.99 0)
+		(at 388.62 34.29 0)
 		(size 16.51 6.3499)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1581,10 +1651,10 @@
 		)
 		(uuid "397ccf53-1ebc-45d4-8bcd-ed5c0112ccf3")
 	)
-	(text_box "USB3.0\nHUB2\n(TUSB8041)"
+	(text_box "USB2\nDebug HUB\n(USB2514)"
 		(exclude_from_sim no)
-		(at 303.53 165.1001 0)
-		(size 33.02 11.4299)
+		(at 299.72 156.2101 0)
+		(size 33.02 29.2099)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -1601,9 +1671,29 @@
 		)
 		(uuid "3bac6a57-14b9-4c1d-9214-660207d9c687")
 	)
-	(text_box "CVM DCDC"
+	(text_box "DBG-MCU\nDEBUG\nHDR"
 		(exclude_from_sim no)
-		(at 119.38 60.96 0)
+		(at 278.13 170.18 0)
+		(size 11.43 8.0376)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 194 194 0.5019607843)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "408b3406-c262-4033-a0fd-24e05b99d101")
+	)
+	(text_box "CVM 5V DCDC"
+		(exclude_from_sim no)
+		(at 115.57 48.26 0)
 		(size 16.51 13.97)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1623,7 +1713,7 @@
 	)
 	(text_box "M.2 Key-M\nNVMe"
 		(exclude_from_sim no)
-		(at 354.33 191.7701 0)
+		(at 350.52 203.2001 0)
 		(size 16.51 15.2399)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1643,7 +1733,7 @@
 	)
 	(text_box "USB TYPE-A"
 		(exclude_from_sim no)
-		(at 340.36 68.58 0)
+		(at 336.55 55.88 0)
 		(size 16.51 5.0799)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1663,7 +1753,7 @@
 	)
 	(text_box "SPI-CAN0\n(MCP2518)"
 		(exclude_from_sim no)
-		(at 279.4 132.08 0)
+		(at 275.59 116.84 0)
 		(size 27.94 11.4299)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1683,7 +1773,7 @@
 	)
 	(text_box "1V1 DCDC"
 		(exclude_from_sim no)
-		(at 149.86 140.97 0)
+		(at 146.05 128.27 0)
 		(size 16.51 13.97)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1703,8 +1793,8 @@
 	)
 	(text_box "260 PIN\nSODIMM CONN"
 		(exclude_from_sim no)
-		(at 214.63 58.42 0)
-		(size 57.15 167.6399)
+		(at 210.82 45.72 0)
+		(size 57.15 177.7999)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -1721,10 +1811,10 @@
 		)
 		(uuid "611ea668-dd43-4354-8b6b-d596f9e3581e")
 	)
-	(text_box "PMIC\nSWD"
+	(text_box "PMIC\nDEBUG\nHDR"
 		(exclude_from_sim no)
-		(at 77.47 134.62 0)
-		(size 6.35 7.6199)
+		(at 72.39 125.73 0)
+		(size 7.62 12.7)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -1743,7 +1833,7 @@
 	)
 	(text_box "LOAD SW"
 		(exclude_from_sim no)
-		(at 358.14 90.17 0)
+		(at 354.33 77.47 0)
 		(size 7.62 6.3499)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1763,7 +1853,7 @@
 	)
 	(text_box "3V3 AON"
 		(exclude_from_sim no)
-		(at 149.86 91.44 0)
+		(at 146.05 78.74 0)
 		(size 16.51 13.97)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1783,7 +1873,7 @@
 	)
 	(text_box "USB TYPE-C"
 		(exclude_from_sim no)
-		(at 354.33 167.6401 0)
+		(at 350.52 158.7501 0)
 		(size 16.51 5.0799)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1801,29 +1891,9 @@
 		)
 		(uuid "6ead6bba-bbd9-4e7e-9bce-a0dfb14814df")
 	)
-	(text_box "PMIC\nUART"
-		(exclude_from_sim no)
-		(at 77.47 144.78 0)
-		(size 6.35 7.6199)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 0 194 194 0.5019607843)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "70bf5503-b737-44f8-bbf1-6bc020218ef4")
-	)
 	(text_box "1V8 LDO"
 		(exclude_from_sim no)
-		(at 149.86 107.95 0)
+		(at 146.05 95.25 0)
 		(size 16.51 13.97)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1843,7 +1913,7 @@
 	)
 	(text_box "USB TYPE-A"
 		(exclude_from_sim no)
-		(at 340.36 113.03 0)
+		(at 336.55 100.33 0)
 		(size 16.51 5.0799)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1863,7 +1933,7 @@
 	)
 	(text_box "5V DCDC"
 		(exclude_from_sim no)
-		(at 119.38 81.28 0)
+		(at 115.57 68.58 0)
 		(size 16.51 13.97)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1883,7 +1953,7 @@
 	)
 	(text_box "5-24V @xxA Microfit 3.0"
 		(exclude_from_sim no)
-		(at 35.56 59.6901 0)
+		(at 31.75 46.9901 0)
 		(size 16.51 7.6199)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1903,7 +1973,7 @@
 	)
 	(text_box "BASEBOARD CIRCUIT"
 		(exclude_from_sim no)
-		(at 392.43 54.6101 0)
+		(at 388.62 41.9101 0)
 		(size 16.51 6.3499)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1921,9 +1991,29 @@
 		)
 		(uuid "8d4c0bbb-f946-49ac-b7b9-94e7f0168b57")
 	)
+	(text_box "USB2 SW\n(FSUSB42)"
+		(exclude_from_sim no)
+		(at 63.5 146.05 0)
+		(size 16.51 7.6201)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 153 0 0.7490196078)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9d98ce7d-1995-47e2-902c-f532009bb016")
+	)
 	(text_box "USB TYPE-A"
 		(exclude_from_sim no)
-		(at 340.36 100.33 0)
+		(at 336.55 87.63 0)
 		(size 16.51 5.0799)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1943,7 +2033,7 @@
 	)
 	(text_box "USB TYPE-A"
 		(exclude_from_sim no)
-		(at 340.36 74.93 0)
+		(at 336.55 62.23 0)
 		(size 16.51 5.0799)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1961,10 +2051,10 @@
 		)
 		(uuid "a87831b1-c584-48ea-8f8c-5dce110c186a")
 	)
-	(text_box "Should we power the debug hub and FTDI parts from the host computer?"
+	(text_box "Power from HOST PC"
 		(exclude_from_sim no)
-		(at 381 160.02 0)
-		(size 24.13 20.8059)
+		(at 339.09 176.53 0)
+		(size 36.83 5.4712)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width -0.0001)
@@ -1978,7 +2068,6 @@
 				(size 1.905 1.905)
 				(thickness 0.381)
 				(bold yes)
-				(color 194 0 0 1)
 			)
 			(justify left top)
 		)
@@ -1986,7 +2075,7 @@
 	)
 	(text_box "LOAD SW"
 		(exclude_from_sim no)
-		(at 358.14 58.42 0)
+		(at 354.33 45.72 0)
 		(size 7.62 6.3499)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2006,7 +2095,7 @@
 	)
 	(text_box "CAN1\nMolex SL"
 		(exclude_from_sim no)
-		(at 354.33 151.13 0)
+		(at 350.52 135.89 0)
 		(size 16.51 7.6199)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2024,9 +2113,9 @@
 		)
 		(uuid "b66c1f6f-1b07-4b8f-a607-226aee58fa3b")
 	)
-	(text_box "FAN"
+	(text_box "FAN\nHEADER"
 		(exclude_from_sim no)
-		(at 160.02 208.2801 0)
+		(at 156.21 195.5801 0)
 		(size 16.51 7.6199)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2046,7 +2135,7 @@
 	)
 	(text_box "SPI-CAN1\n(MCP2518)"
 		(exclude_from_sim no)
-		(at 279.4 148.5901 0)
+		(at 275.59 133.3501 0)
 		(size 27.94 11.4299)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2066,7 +2155,7 @@
 	)
 	(text_box "CAN XCVR\n(MCP2558)"
 		(exclude_from_sim no)
-		(at 322.58 134.62 0)
+		(at 318.77 119.38 0)
 		(size 16.51 7.6199)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2084,9 +2173,29 @@
 		)
 		(uuid "c1a16824-7887-48b2-82a8-d8b996347efc")
 	)
+	(text_box "10V BUCK/BOOST \nDCDC"
+		(exclude_from_sim no)
+		(at 78.74 44.45 0)
+		(size 16.51 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 194 0 0 0.2509803922)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c9ad9aac-3c6d-418d-a8ed-591ddbc6cf65")
+	)
 	(text_box "VOLTAGE/\nCURRENT\nMONITOR"
 		(exclude_from_sim no)
-		(at 69.85 69.85 0)
+		(at 55.88 57.15 0)
 		(size 16.51 8.89)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2106,7 +2215,7 @@
 	)
 	(text_box "USB TYPE-A"
 		(exclude_from_sim no)
-		(at 340.36 81.28 0)
+		(at 336.55 68.58 0)
 		(size 16.51 5.0799)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2126,7 +2235,7 @@
 	)
 	(text_box "CAN XCVR\n(MCP2558)"
 		(exclude_from_sim no)
-		(at 322.58 151.13 0)
+		(at 318.77 135.89 0)
 		(size 16.51 7.6201)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2144,9 +2253,29 @@
 		)
 		(uuid "d7725565-12ea-4ec5-96ec-512b6023cd9a")
 	)
-	(text_box "FT232"
+	(text_box "DEBUG DCDC"
 		(exclude_from_sim no)
-		(at 279.4 170.18 0)
+		(at 350.52 167.64 0)
+		(size 16.51 6.35)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 194 0 0 0.2509803922)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "dda759b0-43ca-479a-9ba5-4ea817c53ba3")
+	)
+	(text_box "RP2354A"
+		(exclude_from_sim no)
+		(at 275.59 161.29 0)
 		(size 16.51 7.6199)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2166,7 +2295,7 @@
 	)
 	(text_box "SODIMM CONN"
 		(exclude_from_sim no)
-		(at 392.43 69.8501 0)
+		(at 388.62 57.1501 0)
 		(size 16.51 6.3499)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2186,7 +2315,7 @@
 	)
 	(text_box "USB TYPE-A"
 		(exclude_from_sim no)
-		(at 340.36 106.68 0)
+		(at 336.55 93.98 0)
 		(size 16.51 5.0799)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2206,7 +2335,7 @@
 	)
 	(polyline
 		(pts
-			(xy 356.87 77.47) (xy 361.95 77.47)
+			(xy 353.06 64.77) (xy 358.14 64.77)
 		)
 		(stroke
 			(width 0)
@@ -2216,7 +2345,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 69.85) (xy 290.83 69.85)
+			(xy 267.97 57.15) (xy 287.02 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2226,7 +2355,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 158.75) (xy 279.4 158.75)
+			(xy 267.97 143.51) (xy 275.59 143.51)
 		)
 		(stroke
 			(width 0)
@@ -2236,7 +2365,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 201.93) (xy 354.33 201.93)
+			(xy 267.97 213.36) (xy 350.52 213.36)
 		)
 		(stroke
 			(width 0)
@@ -2246,7 +2375,7 @@
 	)
 	(polyline
 		(pts
-			(xy 323.85 82.55) (xy 340.36 82.55)
+			(xy 320.04 69.85) (xy 336.55 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2256,7 +2385,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 137.16) (xy 129.54 137.16)
+			(xy 118.11 124.46) (xy 125.73 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2266,7 +2395,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 151.13) (xy 279.4 151.13)
+			(xy 267.97 135.89) (xy 275.59 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2276,7 +2405,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 184.15) (xy 354.33 184.15)
+			(xy 267.97 195.58) (xy 350.52 195.58)
 		)
 		(stroke
 			(width 0)
@@ -2286,7 +2415,7 @@
 	)
 	(polyline
 		(pts
-			(xy 323.85 116.84) (xy 340.36 116.84)
+			(xy 320.04 104.14) (xy 336.55 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2296,7 +2425,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 194.31) (xy 354.33 194.31)
+			(xy 267.97 205.74) (xy 350.52 205.74)
 		)
 		(stroke
 			(width 0)
@@ -2306,7 +2435,7 @@
 	)
 	(polyline
 		(pts
-			(xy 166.37 143.51) (xy 177.8 143.51)
+			(xy 162.56 130.81) (xy 173.99 130.81)
 		)
 		(stroke
 			(width 0)
@@ -2316,7 +2445,7 @@
 	)
 	(polyline
 		(pts
-			(xy 323.85 101.6) (xy 340.36 101.6)
+			(xy 320.04 88.9) (xy 336.55 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2326,7 +2455,7 @@
 	)
 	(polyline
 		(pts
-			(xy 76.2 119.38) (xy 93.98 119.38)
+			(xy 62.23 106.68) (xy 90.17 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2336,7 +2465,7 @@
 	)
 	(polyline
 		(pts
-			(xy 132.08 104.14) (xy 132.08 121.92)
+			(xy 128.27 91.44) (xy 128.27 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2346,7 +2475,7 @@
 	)
 	(polyline
 		(pts
-			(xy 134.62 124.46) (xy 134.62 118.11)
+			(xy 130.81 111.76) (xy 130.81 105.41)
 		)
 		(stroke
 			(width 0)
@@ -2356,17 +2485,7 @@
 	)
 	(polyline
 		(pts
-			(xy 102.87 63.5) (xy 102.87 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "174231d5-783e-476f-9c2a-ea7fe8d6ff29")
-	)
-	(polyline
-		(pts
-			(xy 271.78 176.53) (xy 279.4 176.53)
+			(xy 267.97 167.64) (xy 275.59 167.64)
 		)
 		(stroke
 			(width 0)
@@ -2376,7 +2495,7 @@
 	)
 	(polyline
 		(pts
-			(xy 346.71 168.91) (xy 354.33 168.91)
+			(xy 342.9 160.02) (xy 350.52 160.02)
 		)
 		(stroke
 			(width 0)
@@ -2386,7 +2505,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 72.39) (xy 290.83 72.39)
+			(xy 267.97 59.69) (xy 287.02 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2396,7 +2515,7 @@
 	)
 	(polyline
 		(pts
-			(xy 323.85 110.49) (xy 340.36 110.49)
+			(xy 320.04 97.79) (xy 336.55 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2406,7 +2525,7 @@
 	)
 	(polyline
 		(pts
-			(xy 132.08 151.13) (xy 149.86 151.13)
+			(xy 128.27 138.43) (xy 146.05 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2416,17 +2535,7 @@
 	)
 	(polyline
 		(pts
-			(xy 135.89 72.39) (xy 214.63 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "203d759d-8a76-4ef1-b3af-785787d29508")
-	)
-	(polyline
-		(pts
-			(xy 119.38 73.66) (xy 114.3 73.66)
+			(xy 115.57 60.96) (xy 110.49 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2436,7 +2545,7 @@
 	)
 	(polyline
 		(pts
-			(xy 134.62 137.16) (xy 149.86 137.16)
+			(xy 130.81 124.46) (xy 146.05 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2446,7 +2555,7 @@
 	)
 	(polyline
 		(pts
-			(xy 129.54 153.67) (xy 149.86 153.67)
+			(xy 125.73 140.97) (xy 146.05 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2456,7 +2565,7 @@
 	)
 	(polyline
 		(pts
-			(xy 339.09 154.94) (xy 354.33 154.94)
+			(xy 335.28 139.7) (xy 350.52 139.7)
 		)
 		(stroke
 			(width 0)
@@ -2466,7 +2575,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 156.21) (xy 279.4 156.21)
+			(xy 267.97 140.97) (xy 275.59 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2476,7 +2585,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 121.92) (xy 132.08 121.92)
+			(xy 118.11 109.22) (xy 128.27 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2486,7 +2595,17 @@
 	)
 	(polyline
 		(pts
-			(xy 323.85 78.74) (xy 340.36 78.74)
+			(xy 53.34 149.86) (xy 63.5 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "289fb520-f2a3-446e-b05e-205c8748ecf7")
+	)
+	(polyline
+		(pts
+			(xy 320.04 66.04) (xy 336.55 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2496,7 +2615,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 166.37) (xy 214.63 166.37)
+			(xy 118.11 153.67) (xy 210.82 153.67)
 		)
 		(stroke
 			(width 0)
@@ -2506,7 +2625,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 171.45) (xy 279.4 171.45)
+			(xy 267.97 162.56) (xy 275.59 162.56)
 		)
 		(stroke
 			(width 0)
@@ -2516,7 +2635,7 @@
 	)
 	(polyline
 		(pts
-			(xy 137.16 129.54) (xy 137.16 134.62)
+			(xy 133.35 116.84) (xy 133.35 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2526,7 +2645,7 @@
 	)
 	(polyline
 		(pts
-			(xy 83.82 148.59) (xy 93.98 148.59)
+			(xy 80.01 130.81) (xy 90.17 130.81)
 		)
 		(stroke
 			(width 0)
@@ -2536,7 +2655,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 104.14) (xy 290.83 104.14)
+			(xy 267.97 91.44) (xy 287.02 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2546,7 +2665,7 @@
 	)
 	(polyline
 		(pts
-			(xy 356.87 102.87) (xy 361.95 102.87)
+			(xy 353.06 90.17) (xy 358.14 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2556,7 +2675,7 @@
 	)
 	(polyline
 		(pts
-			(xy 149.86 104.14) (xy 132.08 104.14)
+			(xy 146.05 91.44) (xy 128.27 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2566,7 +2685,7 @@
 	)
 	(polyline
 		(pts
-			(xy 307.34 138.43) (xy 322.58 138.43)
+			(xy 303.53 123.19) (xy 318.77 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2576,7 +2695,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 162.56) (xy 346.71 162.56)
+			(xy 267.97 153.67) (xy 342.9 153.67)
 		)
 		(stroke
 			(width 0)
@@ -2586,7 +2705,7 @@
 	)
 	(polyline
 		(pts
-			(xy 346.71 162.56) (xy 346.71 168.91)
+			(xy 342.9 153.67) (xy 342.9 160.02)
 		)
 		(stroke
 			(width 0)
@@ -2596,7 +2715,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 132.08) (xy 134.62 132.08)
+			(xy 118.11 119.38) (xy 130.81 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2606,7 +2725,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 199.39) (xy 354.33 199.39)
+			(xy 267.97 210.82) (xy 350.52 210.82)
 		)
 		(stroke
 			(width 0)
@@ -2616,7 +2735,7 @@
 	)
 	(polyline
 		(pts
-			(xy 134.62 132.08) (xy 134.62 137.16)
+			(xy 130.81 119.38) (xy 130.81 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2626,7 +2745,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 157.48) (xy 123.19 158.75)
+			(xy 118.11 144.78) (xy 119.38 146.05)
 		)
 		(stroke
 			(width 0)
@@ -2636,7 +2755,7 @@
 	)
 	(polyline
 		(pts
-			(xy 295.91 173.99) (xy 303.53 173.99)
+			(xy 292.1 165.1) (xy 299.72 165.1)
 		)
 		(stroke
 			(width 0)
@@ -2646,7 +2765,7 @@
 	)
 	(polyline
 		(pts
-			(xy 339.09 138.43) (xy 354.33 138.43)
+			(xy 335.28 123.19) (xy 350.52 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2656,7 +2775,7 @@
 	)
 	(polyline
 		(pts
-			(xy 137.16 127) (xy 137.16 120.65)
+			(xy 133.35 114.3) (xy 133.35 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2666,7 +2785,17 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 160.02) (xy 123.19 158.75)
+			(xy 67.31 50.8) (xy 78.74 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c3029f6-1b61-494f-94a0-8b19d9d2e171")
+	)
+	(polyline
+		(pts
+			(xy 118.11 147.32) (xy 119.38 146.05)
 		)
 		(stroke
 			(width 0)
@@ -2676,7 +2805,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 88.9) (xy 290.83 88.9)
+			(xy 267.97 76.2) (xy 287.02 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2686,7 +2815,7 @@
 	)
 	(polyline
 		(pts
-			(xy 114.3 73.66) (xy 114.3 91.44)
+			(xy 110.49 60.96) (xy 110.49 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2696,7 +2825,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 167.64) (xy 303.53 167.64)
+			(xy 267.97 158.75) (xy 299.72 158.75)
 		)
 		(stroke
 			(width 0)
@@ -2706,7 +2835,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 157.48) (xy 121.92 160.02)
+			(xy 118.11 144.78) (xy 118.11 147.32)
 		)
 		(stroke
 			(width 0)
@@ -2716,7 +2845,17 @@
 	)
 	(polyline
 		(pts
-			(xy 114.3 101.6) (xy 149.86 101.6)
+			(xy 95.25 50.8) (xy 115.57 50.8)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "69d401ce-2eec-40ce-a3fa-d7093b90c9c4")
+	)
+	(polyline
+		(pts
+			(xy 110.49 88.9) (xy 146.05 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2726,7 +2865,7 @@
 	)
 	(polyline
 		(pts
-			(xy 166.37 111.76) (xy 177.8 111.76)
+			(xy 162.56 99.06) (xy 173.99 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2736,7 +2875,7 @@
 	)
 	(polyline
 		(pts
-			(xy 114.3 91.44) (xy 119.38 91.44)
+			(xy 110.49 78.74) (xy 115.57 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2746,7 +2885,7 @@
 	)
 	(polyline
 		(pts
-			(xy 83.82 138.43) (xy 93.98 138.43)
+			(xy 80.01 128.27) (xy 90.17 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2756,7 +2895,7 @@
 	)
 	(polyline
 		(pts
-			(xy 135.89 83.82) (xy 177.8 83.82)
+			(xy 132.08 71.12) (xy 173.99 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2766,7 +2905,17 @@
 	)
 	(polyline
 		(pts
-			(xy 129.54 119.38) (xy 129.54 101.6)
+			(xy 80.01 133.35) (xy 90.17 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "729e1ffb-449d-43c2-8cd2-f8b4f666120b")
+	)
+	(polyline
+		(pts
+			(xy 125.73 106.68) (xy 125.73 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2776,7 +2925,7 @@
 	)
 	(polyline
 		(pts
-			(xy 356.87 71.12) (xy 361.95 71.12)
+			(xy 353.06 58.42) (xy 358.14 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2786,7 +2935,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 142.24) (xy 279.4 142.24)
+			(xy 267.97 127) (xy 275.59 127)
 		)
 		(stroke
 			(width 0)
@@ -2796,17 +2945,17 @@
 	)
 	(polyline
 		(pts
-			(xy 52.07 63.5) (xy 73.66 63.5)
+			(xy 80.01 135.89) (xy 90.17 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7725376b-4f9e-4fb9-8c0b-074b566b647b")
+		(uuid "77653de6-6869-4d01-8651-b75aa4a60f1e")
 	)
 	(polyline
 		(pts
-			(xy 323.85 114.3) (xy 340.36 114.3)
+			(xy 320.04 101.6) (xy 336.55 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2816,7 +2965,7 @@
 	)
 	(polyline
 		(pts
-			(xy 132.08 134.62) (xy 132.08 151.13)
+			(xy 128.27 121.92) (xy 128.27 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2826,7 +2975,7 @@
 	)
 	(polyline
 		(pts
-			(xy 137.16 120.65) (xy 149.86 120.65)
+			(xy 133.35 107.95) (xy 146.05 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2836,7 +2985,7 @@
 	)
 	(polyline
 		(pts
-			(xy 80.01 78.74) (xy 80.01 116.84)
+			(xy 66.04 66.04) (xy 66.04 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2846,7 +2995,17 @@
 	)
 	(polyline
 		(pts
-			(xy 356.87 115.57) (xy 361.95 115.57)
+			(xy 48.26 50.8) (xy 59.69 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f60b541-8d72-4aa5-a439-f1ab73debc37")
+	)
+	(polyline
+		(pts
+			(xy 353.06 102.87) (xy 358.14 102.87)
 		)
 		(stroke
 			(width 0)
@@ -2856,7 +3015,17 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 137.16) (xy 279.4 137.16)
+			(xy 292.1 182.88) (xy 299.72 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9237abfe-99dc-4a36-98eb-dd6308973c96")
+	)
+	(polyline
+		(pts
+			(xy 267.97 121.92) (xy 275.59 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2866,7 +3035,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 127) (xy 137.16 127)
+			(xy 118.11 114.3) (xy 133.35 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2876,7 +3045,7 @@
 	)
 	(polyline
 		(pts
-			(xy 323.85 85.09) (xy 340.36 85.09)
+			(xy 320.04 72.39) (xy 336.55 72.39)
 		)
 		(stroke
 			(width 0)
@@ -2886,7 +3055,7 @@
 	)
 	(polyline
 		(pts
-			(xy 323.85 69.85) (xy 340.36 69.85)
+			(xy 320.04 57.15) (xy 336.55 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2896,7 +3065,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 139.7) (xy 279.4 139.7)
+			(xy 267.97 124.46) (xy 275.59 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2906,7 +3075,7 @@
 	)
 	(polyline
 		(pts
-			(xy 214.63 163.83) (xy 213.36 162.56)
+			(xy 210.82 151.13) (xy 209.55 149.86)
 		)
 		(stroke
 			(width 0)
@@ -2916,7 +3085,7 @@
 	)
 	(polyline
 		(pts
-			(xy 80.01 116.84) (xy 93.98 116.84)
+			(xy 66.04 104.14) (xy 90.17 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2926,7 +3095,7 @@
 	)
 	(polyline
 		(pts
-			(xy 135.89 66.04) (xy 214.63 66.04)
+			(xy 132.08 53.34) (xy 210.82 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2936,7 +3105,7 @@
 	)
 	(polyline
 		(pts
-			(xy 76.2 78.74) (xy 76.2 119.38)
+			(xy 62.23 66.04) (xy 62.23 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2946,17 +3115,7 @@
 	)
 	(polyline
 		(pts
-			(xy 81.28 63.5) (xy 119.38 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1f8457f-b3d7-403f-8bd8-2c904b469c6e")
-	)
-	(polyline
-		(pts
-			(xy 271.78 134.62) (xy 279.4 134.62)
+			(xy 267.97 119.38) (xy 275.59 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2966,7 +3125,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 170.18) (xy 214.63 170.18)
+			(xy 118.11 157.48) (xy 210.82 157.48)
 		)
 		(stroke
 			(width 0)
@@ -2976,7 +3135,7 @@
 	)
 	(polyline
 		(pts
-			(xy 323.85 107.95) (xy 340.36 107.95)
+			(xy 320.04 95.25) (xy 336.55 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2986,7 +3145,7 @@
 	)
 	(polyline
 		(pts
-			(xy 356.87 109.22) (xy 361.95 109.22)
+			(xy 353.06 96.52) (xy 358.14 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2996,7 +3155,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 173.99) (xy 279.4 173.99)
+			(xy 267.97 165.1) (xy 275.59 165.1)
 		)
 		(stroke
 			(width 0)
@@ -3006,7 +3165,7 @@
 	)
 	(polyline
 		(pts
-			(xy 323.85 104.14) (xy 340.36 104.14)
+			(xy 320.04 91.44) (xy 336.55 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3016,7 +3175,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 134.62) (xy 132.08 134.62)
+			(xy 118.11 121.92) (xy 128.27 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3026,7 +3185,7 @@
 	)
 	(polyline
 		(pts
-			(xy 176.53 213.36) (xy 214.63 213.36)
+			(xy 172.72 200.66) (xy 210.82 200.66)
 		)
 		(stroke
 			(width 0)
@@ -3036,7 +3195,7 @@
 	)
 	(polyline
 		(pts
-			(xy 290.83 120.65) (xy 280.67 120.65)
+			(xy 287.02 107.95) (xy 276.86 107.95)
 		)
 		(stroke
 			(width 0)
@@ -3046,7 +3205,7 @@
 	)
 	(polyline
 		(pts
-			(xy 336.55 170.18) (xy 354.33 170.18)
+			(xy 332.74 161.29) (xy 350.52 161.29)
 		)
 		(stroke
 			(width 0)
@@ -3056,7 +3215,17 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 101.6) (xy 290.83 101.6)
+			(xy 104.14 50.8) (xy 104.14 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8da49b9-2328-466e-baaa-f403bcd0926b")
+	)
+	(polyline
+		(pts
+			(xy 267.97 88.9) (xy 287.02 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3066,7 +3235,7 @@
 	)
 	(polyline
 		(pts
-			(xy 166.37 95.25) (xy 177.8 95.25)
+			(xy 162.56 82.55) (xy 173.99 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3076,7 +3245,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 204.47) (xy 354.33 204.47)
+			(xy 267.97 215.9) (xy 350.52 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3086,7 +3255,7 @@
 	)
 	(polyline
 		(pts
-			(xy 356.87 83.82) (xy 361.95 83.82)
+			(xy 353.06 71.12) (xy 358.14 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3096,7 +3265,7 @@
 	)
 	(polyline
 		(pts
-			(xy 142.24 95.25) (xy 149.86 95.25)
+			(xy 138.43 82.55) (xy 146.05 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3106,7 +3275,7 @@
 	)
 	(polyline
 		(pts
-			(xy 129.54 137.16) (xy 129.54 153.67)
+			(xy 125.73 124.46) (xy 125.73 140.97)
 		)
 		(stroke
 			(width 0)
@@ -3116,7 +3285,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 129.54) (xy 137.16 129.54)
+			(xy 118.11 116.84) (xy 133.35 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3126,7 +3295,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 162.56) (xy 213.36 162.56)
+			(xy 118.11 149.86) (xy 209.55 149.86)
 		)
 		(stroke
 			(width 0)
@@ -3136,7 +3305,7 @@
 	)
 	(polyline
 		(pts
-			(xy 323.85 76.2) (xy 340.36 76.2)
+			(xy 320.04 63.5) (xy 336.55 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3146,7 +3315,7 @@
 	)
 	(polyline
 		(pts
-			(xy 307.34 154.94) (xy 322.58 154.94)
+			(xy 303.53 139.7) (xy 318.77 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3156,7 +3325,7 @@
 	)
 	(polyline
 		(pts
-			(xy 123.19 158.75) (xy 214.63 158.75)
+			(xy 119.38 146.05) (xy 210.82 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3166,7 +3335,7 @@
 	)
 	(polyline
 		(pts
-			(xy 176.53 210.82) (xy 214.63 210.82)
+			(xy 172.72 198.12) (xy 210.82 198.12)
 		)
 		(stroke
 			(width 0)
@@ -3176,7 +3345,7 @@
 	)
 	(polyline
 		(pts
-			(xy 142.24 83.82) (xy 142.24 95.25)
+			(xy 138.43 71.12) (xy 138.43 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3186,7 +3355,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 124.46) (xy 134.62 124.46)
+			(xy 118.11 111.76) (xy 130.81 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3196,7 +3365,7 @@
 	)
 	(polyline
 		(pts
-			(xy 83.82 129.54) (xy 93.98 129.54)
+			(xy 104.14 100.33) (xy 104.14 97.79)
 		)
 		(stroke
 			(width 0)
@@ -3206,7 +3375,7 @@
 	)
 	(polyline
 		(pts
-			(xy 121.92 119.38) (xy 129.54 119.38)
+			(xy 118.11 106.68) (xy 125.73 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3216,7 +3385,7 @@
 	)
 	(polyline
 		(pts
-			(xy 323.85 72.39) (xy 340.36 72.39)
+			(xy 320.04 59.69) (xy 336.55 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3226,7 +3395,7 @@
 	)
 	(polyline
 		(pts
-			(xy 361.95 64.77) (xy 361.95 83.82)
+			(xy 358.14 52.07) (xy 358.14 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3236,7 +3405,7 @@
 	)
 	(polyline
 		(pts
-			(xy 73.66 63.5) (xy 73.66 69.85)
+			(xy 59.69 50.8) (xy 59.69 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3246,7 +3415,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 196.85) (xy 354.33 196.85)
+			(xy 267.97 208.28) (xy 350.52 208.28)
 		)
 		(stroke
 			(width 0)
@@ -3256,7 +3425,7 @@
 	)
 	(polyline
 		(pts
-			(xy 280.67 120.65) (xy 280.67 88.9)
+			(xy 276.86 107.95) (xy 276.86 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3266,7 +3435,7 @@
 	)
 	(polyline
 		(pts
-			(xy 214.63 161.29) (xy 213.36 162.56)
+			(xy 210.82 148.59) (xy 209.55 149.86)
 		)
 		(stroke
 			(width 0)
@@ -3276,7 +3445,7 @@
 	)
 	(polyline
 		(pts
-			(xy 81.28 63.5) (xy 81.28 69.85)
+			(xy 67.31 50.8) (xy 67.31 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3286,7 +3455,7 @@
 	)
 	(polyline
 		(pts
-			(xy 102.87 83.82) (xy 119.38 83.82)
+			(xy 104.14 69.85) (xy 115.57 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3296,7 +3465,7 @@
 	)
 	(polyline
 		(pts
-			(xy 361.95 96.52) (xy 361.95 115.57)
+			(xy 358.14 83.82) (xy 358.14 102.87)
 		)
 		(stroke
 			(width 0)
@@ -3306,7 +3475,7 @@
 	)
 	(polyline
 		(pts
-			(xy 114.3 93.98) (xy 114.3 101.6)
+			(xy 110.49 81.28) (xy 110.49 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3316,7 +3485,17 @@
 	)
 	(polyline
 		(pts
-			(xy 166.37 127) (xy 177.8 127)
+			(xy 80.01 149.86) (xy 90.17 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6fa625f-04a8-4335-a19e-ddff25036acd")
+	)
+	(polyline
+		(pts
+			(xy 162.56 114.3) (xy 173.99 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3326,7 +3505,7 @@
 	)
 	(polyline
 		(pts
-			(xy 134.62 118.11) (xy 149.86 118.11)
+			(xy 130.81 105.41) (xy 146.05 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3336,7 +3515,7 @@
 	)
 	(polyline
 		(pts
-			(xy 271.78 153.67) (xy 279.4 153.67)
+			(xy 267.97 138.43) (xy 275.59 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3346,7 +3525,7 @@
 	)
 	(polyline
 		(pts
-			(xy 137.16 134.62) (xy 149.86 134.62)
+			(xy 133.35 121.92) (xy 146.05 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3356,7 +3535,7 @@
 	)
 	(polyline
 		(pts
-			(xy 119.38 93.98) (xy 114.3 93.98)
+			(xy 115.57 81.28) (xy 110.49 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3366,7 +3545,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 77.47 63.5 90)
+		(at 63.5 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3376,7 +3555,7 @@
 		(dnp no)
 		(uuid "6a502844-5860-466b-8f8b-bd0bcc60244e")
 		(property "Reference" "R1"
-			(at 77.47 57.15 90)
+			(at 63.5 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3387,7 +3566,7 @@
 			)
 		)
 		(property "Value" "R_s"
-			(at 77.47 60.96 90)
+			(at 63.5 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3397,7 +3576,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.724 62.484 90)
+			(at 63.754 49.784 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3408,7 +3587,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 63.5 0)
+			(at 63.5 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3419,7 +3598,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 77.47 63.5 0)
+			(at 63.5 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

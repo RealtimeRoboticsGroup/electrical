@@ -6,12 +6,12 @@
 	(paper "B")
 	(title_block
 		(title "TVS Nano")
-		(date "2026-12-31")
+		(date "2027-01-01")
 		(rev "1")
 	)
 	(lib_symbols)
 	(sheet
-		(at 22.86 48.26)
+		(at 22.86 27.94)
 		(size 39.37 6.35)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -26,7 +26,7 @@
 		)
 		(uuid "04d15fa8-8e50-4223-b7cf-cceb5af92390")
 		(property "Sheetname" "Block Diagram"
-			(at 42.4234 51.4524 0)
+			(at 42.4234 31.1324 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36,7 +36,7 @@
 			)
 		)
 		(property "Sheetfile" "block-diagram.kicad_sch"
-			(at 23.0027 47.7352 0)
+			(at 23.0027 27.4152 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47,7 +47,7 @@
 			)
 		)
 		(property "Page" "${#}/${##}"
-			(at 61.9201 48.7214 0)
+			(at 61.9201 28.4014 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -66,7 +66,7 @@
 		)
 	)
 	(sheet
-		(at 22.86 38.1)
+		(at 22.86 48.26)
 		(size 39.37 6.35)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -81,7 +81,7 @@
 		)
 		(uuid "9d5d46b4-8665-49ef-ab09-d99eb8d4deb6")
 		(property "Sheetname" "Design Notes"
-			(at 42.1794 41.0773 0)
+			(at 42.1794 51.2373 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -91,7 +91,7 @@
 			)
 		)
 		(property "Sheetfile" "design-notes1.kicad_sch"
-			(at 22.9455 37.7468 0)
+			(at 22.9455 47.9068 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -102,7 +102,7 @@
 			)
 		)
 		(property "Page" "${#}/${##}"
-			(at 61.9961 38.5794 0)
+			(at 61.9961 48.7394 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -121,7 +121,7 @@
 		)
 	)
 	(sheet
-		(at 22.86 27.94)
+		(at 22.86 38.1)
 		(size 39.37 6.35)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -136,7 +136,7 @@
 		)
 		(uuid "efe94d56-ea2a-43a1-a6ef-acdf283a7833")
 		(property "Sheetname" "Power Architecture"
-			(at 42.418 31.242 0)
+			(at 42.418 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -146,7 +146,7 @@
 			)
 		)
 		(property "Sheetfile" "power-architecture.kicad_sch"
-			(at 22.86 27.686 0)
+			(at 22.86 37.846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -157,7 +157,7 @@
 			)
 		)
 		(property "Page" "${#}/${##}"
-			(at 61.976 28.448 0)
+			(at 61.976 38.608 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -6,7 +6,7 @@
 	(paper "B")
 	(title_block
 		(title "TVS Nano")
-		(date "2026-12-31")
+		(date "2027-01-01")
 		(rev "1")
 	)
 	(lib_symbols)
